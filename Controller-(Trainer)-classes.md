@@ -64,4 +64,36 @@ Passives:
 * Increased chance to increase the tier of DVs for Fire types
 * Increased chance to increase the tier of DVs for Mineral types
 ***
+Marine (Bonuses to acquiring Water, Air and Cold types)
+
+Passives:
+* Increased catch chance for Water Types
+* Increased catch chance for Air Types
+* Increased catch chance for Mineral Types
+* Increased exp acquiry for Water Types
+* Increased exp acquiry for Air Types
+* Increased exp acquiry for Mineral Types
+* Increased ability exp acquiry for Water type abilities
+* Increased ability exp acquiry for Air abilities
+* Increased ability exp acquiry for Mineral type abilities
+* Increased chance to increase the tier of DVs for Water types
+* Increased chance to increase the tier of DVs for Air types
+* Increased chance to increase the tier of DVs for Mineral types
+***
+Archeologist (Bonuses to acquiring Ground, Megafauna and Plant types)
+
+Passives:
+* Increased catch chance for Ground Types
+* Increased catch chance for Megafauna Types
+* Increased catch chance for Plant Types
+* Increased exp acquiry for Ground Types
+* Increased exp acquiry for Megafauna Types
+* Increased exp acquiry for Plant Types
+* Increased ability exp acquiry for Ground type abilities
+* Increased ability exp acquiry for Megafauna abilities
+* Increased ability exp acquiry for Plant type abilities
+* Increased chance to increase the tier of DVs for Ground types
+* Increased chance to increase the tier of DVs for Megafauna types
+* Increased chance to increase the tier of DVs for Plant types
+***
 These passives can be leveled up with character levels. The character gains levels as Exorions are caught, leveled, as they defeat enemies or as abilities are leveled. Only leveling and catching the classes' focus types will give character levels.
