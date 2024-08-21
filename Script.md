@@ -14,3 +14,15 @@ There is a log in the camp. With following entries for each player class:
 * Engineer: "I asked if I could do field tests for some new tech. They approved and so here we are. A controller camps with me to guard me."
 * Marine: "We are on our way to the coast. I am to look for suitable places to build ports or shipyards. Let's see what we will find."
 * Archeologist: "There are rumors of ancient ruins in the area. We set up camp and I began digging. Will we find something?"
+
+As the player leaves the camp he finds the cropse of the controller.
+
+"Holy! He got slaughtered. His gauntlet is still functional. I will equip it, just in case. There is also a functioning jailing chip. Let's try this out!"
+
+Now the player can choose one of three starter Eoxrion from their class.
+
+"Ok, with this I hope that I will make it to town."
+
+The player progresses to the first town. Before the first town is the area boss.
+
+"When the first Exorion reaches lvl 2, the player character will say: "Looks like I have a talent in this."
