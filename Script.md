@@ -8,9 +8,9 @@ The player says: "Shit, did he die? Oh no, the repeller broke. What? Why? Is som
 
 There is a log in the camp. With following entries for each player class:
 
-Botanist: "I was sent to analyze the plants in the area for agricultural or medical use. I will be here for day or two and then return."
-Mystic: "We came here so I could look for Omniforce signatures. Nothing major yet. Continueing the search."
-Hiker: "I was asked to survey the local mountains. A controller is here to guard me. I will survey a few more paths."
-Engineer: "I asked if I could do field tests for some new tech. They approved and so here we are. A controller camps with me to guard me."
-Marine: "We are on our way to the coast. I am to look for suitable places to build ports or shipyards. Let's see what we will find."
-Archeologist: "There are rumors of ancient ruins in the area. We set up camp and I began digging. Will we find something?"
+* Botanist: "I was sent to analyze the plants in the area for agricultural or medical use. I will be here for day or two and then return."
+* Mystic: "We came here so I could look for Omniforce signatures. Nothing major yet. Continueing the search."
+* Hiker: "I was asked to survey the local mountains. A controller is here to guard me. I will survey a few more paths."
+* Engineer: "I asked if I could do field tests for some new tech. They approved and so here we are. A controller camps with me to guard me."
+* Marine: "We are on our way to the coast. I am to look for suitable places to build ports or shipyards. Let's see what we will find."
+* Archeologist: "There are rumors of ancient ruins in the area. We set up camp and I began digging. Will we find something?"
