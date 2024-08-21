@@ -48,4 +48,20 @@ Passives:
 * Increased chance to increase the tier of DVs for Plant types
 * Increased chance to increase the tier of DVs for Insect types
 ***
+Engineer (Bonuses to acquiring Lightning, Fire and Mineral types)
+
+Passives:
+* Increased catch chance for Lightning Types
+* Increased catch chance for Fire Types
+* Increased catch chance for Mineral Types
+* Increased exp acquiry for Lightning Types
+* Increased exp acquiry for Fire Types
+* Increased exp acquiry for Mineral Types
+* Increased ability exp acquiry for Lightning type abilities
+* Increased ability exp acquiry for Fire abilities
+* Increased ability exp acquiry for Mineral type abilities
+* Increased chance to increase the tier of DVs for Lightning types
+* Increased chance to increase the tier of DVs for Fire types
+* Increased chance to increase the tier of DVs for Mineral types
+***
 These passives can be leveled up with character levels. The character gains levels as Exorions are caught, leveled, as they defeat enemies or as abilities are leveled. Only leveling and catching the classes' focus types will give character levels.
