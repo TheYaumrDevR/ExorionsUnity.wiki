@@ -19,7 +19,7 @@ As the player leaves the camp he finds the cropse of the controller.
 
 "Holy! He got slaughtered. His gauntlet is still functional. I will equip it, just in case. There is also a functioning jailing chip. Let's try this out!"
 
-Now the player can choose one of three starter Eoxrion from their class.
+Now the player can choose one of three starter Exorion from their class.
 
 "Ok, with this I hope that I will make it to town."
 
