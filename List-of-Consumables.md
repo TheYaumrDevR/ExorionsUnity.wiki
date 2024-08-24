@@ -43,3 +43,19 @@
 * Description: Used as currency at Exorion Breeders to make them breed one pair of Exorions for you.
 
 * Lore: These ancient scientific journal copies discuss and explain Exorion breeding techniques to receive better results when breeding Exorions. Exorion  Breeders are very interested in these. So much that the only currency they take for breeding Exorions for you is these journals.
+
+***
+
+## Exorion Growth Hormones
+
+* Description: Increases the level of an Exorion by one.
+
+* Lore: As in animal breeding, these growth hormones were created to make Exorions mature faster with less effort.
+
+***
+
+## Exorion Metamorphosis Hormones
+
+* Description: Transforms an Exorion to its next species tier. Cannot be used on Exorions which already have the highest species tier.
+
+* Lore: Exorions are born in a weak, larval form. They can advance to the nymph and the adult form with the injection of these hormones. Since the nymph and adult forms are far more powerful, they were locked behind these substances, so that Exorions born in the wild would not be able to unlock their unrestricted power.
