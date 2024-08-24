@@ -26,7 +26,7 @@
 
 * Description: Use on Exorions, Abilities or Ability Chips to randomize and corrupt them. Corrupting means they can no longer be changed by items. Randomizing means any of their aspects will be randomized or nothing will happen at all.
 
-* Lore: It is believed that these originated as Exorion and Ability cloning instructions which suffered data corruption.
+* Lore: It is believed that these originated as Exorion and Ability cloning instructions for Exorion cloning kits which suffered data corruption.
 
 ***
 
