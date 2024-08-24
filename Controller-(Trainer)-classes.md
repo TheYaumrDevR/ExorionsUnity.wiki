@@ -1,6 +1,7 @@
 When selecting a new character the players first has to select a Controller (trainer) class. Following are available
 ***
-Hiker (Bonuses to acquiring Ground, Mineral and Cold types)
+## Hiker 
+(Bonuses to acquiring Ground, Mineral and Cold types)
 
 Passives:
 * Increased catch chance for Mineral Types
@@ -16,7 +17,8 @@ Passives:
 * Increased chance to increase the tier of DVs for Ground types
 * Increased chance to increase the tier of DVs for Cold types
 ***
-Mystic (Bonuses to acquiring Demonic, Magic and Undead types)
+## Mystic 
+(Bonuses to acquiring Demonic, Magic and Undead types)
 
 Passives:
 * Increased catch chance for Undead Types
@@ -32,7 +34,8 @@ Passives:
 * Increased chance to increase the tier of DVs for Magic types
 * Increased chance to increase the tier of DVs for Demonic types
 ***
-Botanist (Bonuses to acquiring Plant, Poison and Insect types)
+## Botanist 
+(Bonuses to acquiring Plant, Poison and Insect types)
 
 Passives:
 * Increased catch chance for Poison Types
@@ -48,7 +51,8 @@ Passives:
 * Increased chance to increase the tier of DVs for Plant types
 * Increased chance to increase the tier of DVs for Insect types
 ***
-Engineer (Bonuses to acquiring Lightning, Fire and Mineral types)
+## Engineer 
+(Bonuses to acquiring Lightning, Fire and Mineral types)
 
 Passives:
 * Increased catch chance for Lightning Types
@@ -64,7 +68,8 @@ Passives:
 * Increased chance to increase the tier of DVs for Fire types
 * Increased chance to increase the tier of DVs for Mineral types
 ***
-Marine (Bonuses to acquiring Water, Air and Cold types)
+## Marine 
+(Bonuses to acquiring Water, Air and Cold types)
 
 Passives:
 * Increased catch chance for Water Types
@@ -80,7 +85,8 @@ Passives:
 * Increased chance to increase the tier of DVs for Air types
 * Increased chance to increase the tier of DVs for Mineral types
 ***
-Archeologist (Bonuses to acquiring Ground, Megafauna and Plant types)
+## Archeologist 
+(Bonuses to acquiring Ground, Megafauna and Plant types)
 
 Passives:
 * Increased catch chance for Ground Types
