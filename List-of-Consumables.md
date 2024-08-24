@@ -11,3 +11,27 @@
 * Description: Use on an ability or ability chip to increase the ability's decryption level by 1.
 
 * Lore: Each Exorion ability has an encrypted extra effect. Their instructions can be unlocked through these decryption keys. It is unknown for what reason certain aspects of an ability were encrypted. Perhaps so that rogue and feral Exorion abilities would not become too powerful on their own.
+
+***
+
+## Ability Mastery Program
+
+* Description: Use on an ability or ability chip to increase its mastery level.
+
+* Lore: These programs were created to more quickly increase the power of Exorions.
+
+***
+
+## Corruptive Data Randomizer
+
+* Description: Use on Exorions, Abilities or Ability Chips to randomize and corrupt them. Corrupting means they can no longer be changed by items. Randomizing means any of their aspects will be randomized or nothing will happen at all.
+
+* Lore: It is believed that these originated as Exorion and Ability cloning instructions which suffered data corruption.
+
+***
+
+## Exorion Cloning Kit
+
+* Description: Can be used to perfectly clone an Exorion. Perfectly replicates its learned Abilities, its Gene Values, its Level, its Super Affixes, its Affixes, its skin, its species. Does not work on Legendaries.
+
+* Lore: These were invented to clone perfect Exorion. Since they were expensive and complicated to make they were very rare.
