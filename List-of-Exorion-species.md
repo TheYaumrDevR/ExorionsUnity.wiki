@@ -1,5 +1,6 @@
 ## Mystic Demonic Starter
 
+* Name:
 * Type: Demonic / Magic
 
 ### Super Affixes
