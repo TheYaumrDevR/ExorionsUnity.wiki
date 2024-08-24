@@ -77,3 +77,11 @@
 * Lore: These chips work by extracting part of an Exorion's free will from its thoughts and imprinting them onto the chip. There are strong regulations in place for researching this technology so that no one will modify it to extend it to humans.
 
 * Design Notes: They can roll Super Affixes (implicits) and Affixes which enhance the captured Exorions with effects. They also have Legendary versions.
+
+***
+
+## Exorion Field Teleporter
+
+* Description: Swaps an Exorion from the Exorion storage facility with an Exorion in the party. Can be used anywhere. Consumed on use.
+
+* Lore: The Exorion storage facilities store a Controller's excess Exorions. To swap Exorions between the party and the storage facility a Controller needs to visit the facility. These limited items were invented when this is not an option, because the Controller is in the field and cannot return, but needs a different Exorion.
