@@ -2,9 +2,9 @@
 
 * Type: Demonic / Magic
 
-***
+### Super Affixes
 
-Base Stats
+### Base Stats
 
 * HP:
 * MP:
@@ -13,3 +13,5 @@ Base Stats
 * Physical Defense Rating:
 * Energy Defense Rating:
 * Speed:
+
+### Learnset
