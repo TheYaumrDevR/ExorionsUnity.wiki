@@ -1,1 +1,1 @@
-* Speed Acceleration has +1 to Maximum Stacks
+* Velocity Charges granted by Speed Acceleration have +1 to maximum stacks.
