@@ -67,3 +67,13 @@
 * Description: Transforms an Exorion in its nymph tier to the adult tier. Or an Exorion in the larva tier to the nymph tier. Cannot be used on adult tier Exorions.
 
 * Lore: Exorions are born in a weak, larval form. They can advance to the nymph and the adult form with the injection of respective hormones. Since the nymph and adult forms are far more powerful, they were locked behind these substances, so that Exorions born in the wild would not be able to unlock their unrestricted power.
+
+***
+
+## Mind Control Chip
+
+* Description: Can be used to capture an Exorion.
+
+* Lore: These chips work by extracting part of an Exorion's free will from its thoughts and imprinting them onto the chip. There are strong regulations in place for researching this technology so that no one will modify it to extend it to humans.
+
+* Design Notes: They can roll Super Affixes (implicits) and Affixes which enhance the captured Exorions with effects. They also have Legendary versions.
