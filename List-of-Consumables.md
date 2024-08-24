@@ -34,4 +34,4 @@
 
 * Description: Can be used to perfectly clone an Exorion. Perfectly replicates its learned Abilities, its Gene Values, its Level, its Super Affixes, its Affixes, its skin, its Species. Does not work on Legendaries.
 
-* Lore: These were invented to clone perfect Exorion. Since they were expensive and complicated to make they were very rare.
+* Lore: These were invented to clone perfect Exorion. Since they were expensive and complicated to make they are very rare.
