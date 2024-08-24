@@ -54,8 +54,16 @@
 
 ***
 
-## Exorion Metamorphosis Hormones
+## Larva Metamorphosis Hormones
 
-* Description: Transforms an Exorion to its next species tier. Cannot be used on Exorions which already have the highest species tier.
+* Description: Transforms an Exorion in its larval tier to the nymph tier. Cannot be used on nymph or adult tier Exorions.
 
-* Lore: Exorions are born in a weak, larval form. They can advance to the nymph and the adult form with the injection of these hormones. Since the nymph and adult forms are far more powerful, they were locked behind these substances, so that Exorions born in the wild would not be able to unlock their unrestricted power.
+* Lore: Exorions are born in a weak, larval form. They can advance to the nymph and the adult form with the injection of respective hormones. Since the nymph and adult forms are far more powerful, they were locked behind these substances, so that Exorions born in the wild would not be able to unlock their unrestricted power.
+
+***
+
+## Universal Metamorphosis Hormones
+
+* Description: Transforms an Exorion in its nymph tier to the adult tier. Or an Exorion in the larva tier to the nymph tier. Cannot be used on adult tier Exorions.
+
+* Lore: Exorions are born in a weak, larval form. They can advance to the nymph and the adult form with the injection of respective hormones. Since the nymph and adult forms are far more powerful, they were locked behind these substances, so that Exorions born in the wild would not be able to unlock their unrestricted power.
