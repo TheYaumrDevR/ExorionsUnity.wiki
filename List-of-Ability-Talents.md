@@ -1,2 +1,1 @@
-* Abilities cost 1 less mana
-* 
+* Speed Acceleration has +1 to Maximum Stacks
