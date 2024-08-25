@@ -11,3 +11,17 @@
 * Chance to Crit: -
 * Speed Modifier: +2 per level
 * Mana Cost: 1
+
+## Petrifying Gaze
+
+* Type: Demonic
+* Description: Chance to paralyze enemies on hit.
+* Mastery Effect: +0.5% to chance to Hit per level
+* Decryption Level Effect: +1% chance to apply Shocked
+
+***
+
+* Chance to Hit: 80% + 0.5% per mastery level
+* Chance to Crit: -
+* Speed Modifier: 0
+* Mana Cost: 1
