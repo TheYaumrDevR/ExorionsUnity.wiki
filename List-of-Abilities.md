@@ -5,6 +5,8 @@
 * Mastery Effect: While using the ability gain +2 to speed rating per level.
 * Decryption Level Effect: +1% Chance to grant two Velocity Charges per cast.
 
+***
+
 * Chance to Hit: -
 * Chance to Crit: -
 * Speed Modifier: +2 per level
