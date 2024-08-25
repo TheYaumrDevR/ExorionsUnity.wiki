@@ -1,3 +1,5 @@
+## Maps
+
 * Maps are randomized to a certain degree every time they are created (In MMO mode they have a fixed layout which gets randomized every 30min).
 * Maps have patches of tall grass. Caves have patches of mist / fog. Water has patches of deep water.
 * The patches are guarded by a single enemy or a pack of enemies. The enemies can be wild Exorion or Controllers.
