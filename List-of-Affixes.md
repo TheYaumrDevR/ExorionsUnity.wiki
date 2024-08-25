@@ -1,0 +1,10 @@
+* +1 to Maximum Velocity Charges
+* +2 to Maximum Velocity Charges
+* +1 to Maximum Power Charges
+* +2 to Maximum Power Charges
+* +1 to Maximum Brutality Charges
+* +2 to Maximum Brutality Charges
+* +1 to Maximum Barrier Charges
+* +2 to Maximum Barrier Charges
+* +1 to Maximum Hardening Charges
+* +2 to Maximum Hardening Charges
