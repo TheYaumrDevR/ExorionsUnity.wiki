@@ -1,3 +1,10 @@
+## Map Generation
+
+* Maps consist of chunks of 16 * 16 * 256(height) blocks.
+* The chunks are rendered by the YAUMR chunk rendering engine
+* Chunks are defined in XML files with blocktypes and positions
+* A map is an XML file containing chunk references in their map grid position
+
 ## Maps
 
 * Maps are randomized to a certain degree every time they are created (In MMO mode they have a fixed layout which gets randomized every 30min).
