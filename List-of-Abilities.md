@@ -12,6 +12,7 @@
 * Chance to Crit: -
 * Speed Modifier: +2 per level
 * Mana Cost: 1
+* No. of enemies / allies hit: 1
 
 ## Petrifying Gaze
 
@@ -27,6 +28,7 @@
 * Chance to Crit: -
 * Speed Modifier: 0
 * Mana Cost: 1
+* No. of enemies / allies hit: 2
 
 ## Magic Charge Attack
 
@@ -38,3 +40,4 @@
 
 * Chance to Crit: +6.7%
 * Speed Modifier: 0
+* No. of enemies / allies hit: 1
