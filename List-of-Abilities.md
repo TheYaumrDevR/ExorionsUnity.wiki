@@ -25,3 +25,8 @@
 * Chance to Crit: -
 * Speed Modifier: 0
 * Mana Cost: 1
+
+## Magic Charge Attack
+
+* Type: Magic
+* Description: Charges the body with magic energies and then runs into the enemy. Causes physical magic damage. 50% of damage is converted into energy damage.
