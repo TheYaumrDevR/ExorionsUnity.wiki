@@ -30,3 +30,8 @@
 
 * Type: Magic
 * Description: Charges the body with magic energies and then runs into the enemy. Causes physical magic damage. 50% of damage is converted into energy damage.
+
+***
+
+* Chance to Crit: +6.7%
+* Speed Modifier: 0
