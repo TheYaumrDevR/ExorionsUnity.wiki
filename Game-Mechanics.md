@@ -1,9 +1,13 @@
 ## Map Generation
 
-* Maps consist of chunks of 16 * 16 * 256(height) blocks.
+* Map terrain consist of chunks of 16 * 16 * 256(height) blocks.
 * The chunks are rendered by the YAUMR chunk rendering engine
 * Chunks are defined in XML files with blocktypes and positions
 * A map is an XML file containing chunk references in their map grid position
+
+* Objects placed on top of the terrain, such as buildings or vehicles will be premodelled objects, loaded and inserted into the chunk externally.
+* The chunk XML can have a reference to these predefined models with their placement coordinate
+* Chunks also have walk, collision, water, encounter, NPC spawn, etc. tile information
 
 ## Maps
 
