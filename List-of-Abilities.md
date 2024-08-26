@@ -1,6 +1,7 @@
 ## Speed Acceleration
 
 * Type: Magic
+* Offensive Type: -
 * Description: Grants 1 Velocity Charge. Does not grant any more Velocity Charge, if the Exorion already has 6, unless modified by a passive. Velocity Charges increase the Speed of Exorions.
 * Mastery Effect: While using the ability gain +2 to speed rating per level.
 * Decryption Level Effect: +1% Chance to grant two Velocity Charges per cast.
@@ -15,6 +16,7 @@
 ## Petrifying Gaze
 
 * Type: Demonic
+* Offensive Type: -
 * Description: Chance to paralyze enemies on hit.
 * Mastery Effect: +0.5% to chance to Hit per level
 * Decryption Level Effect: +1% chance to apply Shocked
@@ -29,6 +31,7 @@
 ## Magic Charge Attack
 
 * Type: Magic
+* Offensive Type: Physical
 * Description: Charges the body with magic energies and then runs into the enemy. Causes physical magic damage. 50% of damage is converted into energy damage.
 
 ***
