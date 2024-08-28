@@ -9,6 +9,7 @@
 
 ***
 
+* Attack Power Modifier: -
 * Chance to Hit: -
 * Chance to Crit: -
 * Speed Modifier: +2 per level
@@ -26,6 +27,7 @@
 
 ***
 
+* Attack Power Modifier: -
 * Chance to Hit: 80% + 0.5% per mastery level
 * Chance to Crit: -
 * Speed Modifier: 0
@@ -38,9 +40,13 @@
 * Offensive Type: Physical
 * Makes Contact: Yes
 * Description: Charges the body with magic energies and then runs into the enemy. Causes physical magic damage. 50% of damage is converted into energy damage.
+* Mastery Effect: +2 to Attack Power Modifier per Level
+* Decryption Level Effect: +1% of damage is dealt as extra energy damage
 
 ***
 
+* Attack Power Modifier: +60
+* Chance to Hit: 95%
 * Chance to Crit: +6.7%
 * Speed Modifier: 0
 * No. of enemies / allies hit: 1
