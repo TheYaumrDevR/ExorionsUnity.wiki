@@ -31,7 +31,7 @@
 * Chance to Hit: 80% + 0.5% per mastery level
 * Chance to Crit: -
 * Speed Modifier: 0
-* Mana Cost: 1
+* Mana Cost: 2
 * No. of enemies / allies hit: 2
 
 ## Magic Charge Attack
@@ -49,4 +49,5 @@
 * Chance to Hit: 95%
 * Chance to Crit: +6.7%
 * Speed Modifier: 0
+* Mana Cost: 1
 * No. of enemies / allies hit: 1
