@@ -85,3 +85,11 @@
 * Description: Swaps an Exorion from the Exorion storage facility with an Exorion in the party. Can be used anywhere. Consumed on use.
 
 * Lore: The Exorion storage facilities store a Controller's excess Exorions. To swap Exorions between the party and the storage facility a Controller needs to visit the facility. These limited items were invented when this is not an option, because the Controller is in the field and cannot return, but needs a different Exorion.
+
+***
+
+## Genetic Marker: Health
+
+* Description: Increases the Gene Expression % of the HP stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
+
+* Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
