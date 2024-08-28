@@ -93,3 +93,51 @@
 * Description: Increases the Gene Expression % of the HP stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
 
 * Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
+
+***
+
+## Genetic Marker: Energy
+
+* Description: Increases the Gene Expression % of the MP stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
+
+* Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
+
+***
+
+## Genetic Marker: Strength
+
+* Description: Increases the Gene Expression % of the Physical Attack Rating stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
+
+* Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
+
+***
+
+## Genetic Marker: Power
+
+* Description: Increases the Gene Expression % of the Energy Attack Rating stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
+
+* Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
+
+***
+
+## Genetic Marker: Endurance
+
+* Description: Increases the Gene Expression % of the Physical Defense Rating stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
+
+* Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
+
+***
+
+## Genetic Marker: Resistance
+
+* Description: Increases the Gene Expression % of the Energy Defense Rating stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
+
+* Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
+
+***
+
+## Genetic Marker: Swiftness
+
+* Description: Increases the Gene Expression % of the Speed stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
+
+* Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
