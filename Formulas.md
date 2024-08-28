@@ -1,1 +1,1 @@
-Damage Reduction% = 
+* Damage Reduction% = 
