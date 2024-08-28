@@ -18,3 +18,9 @@
 * The player can then pick up the items or attempt to capture the Exorions.
 * Once the patch is drained, it will not cause any wild encounters anymore.
 * Patches contain more and rarer items the bigger and more powerful packs are defeated.
+
+## Gene Expression
+
+* Exorion Stats can have a "Gene Expression %" from 0 to 20.
+* The maximum "Gene Expression %" of all stats combined cannot exceed 50%.
+* The "Gene Expression %" increases the power of the stat by the percentage. E.g. a base attack stat of "100" becomes "120" with a "Gene Expression %" of 20%.
