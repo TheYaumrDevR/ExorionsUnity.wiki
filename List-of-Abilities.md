@@ -9,6 +9,7 @@
 
 ***
 
+* Level Req.: 2
 * Attack Power Modifier: -
 * Chance to Hit: -
 * Chance to Crit: -
@@ -27,6 +28,7 @@
 
 ***
 
+* Level Req.: 6
 * Attack Power Modifier: -
 * Chance to Hit: 80% + 0.5% per mastery level
 * Chance to Crit: -
@@ -45,6 +47,7 @@
 
 ***
 
+* Level Req.: 1
 * Attack Power Modifier: +60
 * Chance to Hit: 95%
 * Chance to Crit: +6.7%
