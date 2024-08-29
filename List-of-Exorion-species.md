@@ -1,7 +1,14 @@
+## Mystic Magic Starter
+
+* Name: Wormni
+* Type: Magic
+* Design: Transparent worm which flies through air using the Omniforce
+
 ## Mystic Demonic Starter
 
 * Name: Darhor
 * Type: Demonic / Magic
+* Design: Four legs hoofed animal, two big Horns, Tail with magical abilities
 
 ### Base Stats
 
