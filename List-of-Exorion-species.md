@@ -19,8 +19,6 @@
 
 ### Learnset
 
-[Speed Acceleration](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/List-of-Abilities#speed-acceleration)
-
-[Petrifying Gaze](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/List-of-Abilities#petrifying-gaze)
-
-[Magic Charge Attack](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/List-of-Abilities#magic-charge-attack)
+* [Speed Acceleration](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/List-of-Abilities#speed-acceleration)
+* [Petrifying Gaze](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/List-of-Abilities#petrifying-gaze)
+* [Magic Charge Attack](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/List-of-Abilities#magic-charge-attack)
