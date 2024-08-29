@@ -11,3 +11,9 @@
 ## Half of Times Doubled
 
 * Abilities which grant a stack of a charge have a 50% chance to grant an additional charge.
+
+## One Trick Pony
+
+* +30 to Mastery Levels to ability on first ability slot
+* +30 to Decryption Levels to ability on first ability slot
+* Can only use ability on first ability slot
