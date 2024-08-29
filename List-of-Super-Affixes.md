@@ -17,3 +17,8 @@
 * +30 to Mastery Levels to ability on first ability slot
 * +30 to Decryption Levels to ability on first ability slot
 * Can only use ability on first ability slot
+
+## Risk Aversion
+
+* Hits from damaging attacks cannot be evaded
+* Cannot deal critical strikes
