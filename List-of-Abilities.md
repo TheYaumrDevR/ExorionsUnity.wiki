@@ -54,3 +54,22 @@
 * Speed Modifier: 0
 * Mana Cost: 1
 * No. of enemies / allies hit: 1
+
+## Simulacrum
+
+* Type: Magic
+* Offensive Type: -
+* Makes Contact: No
+* Description: Creates a copy of the Exorion. The copy will duplicate the next ability used with 50% chance to hit. After that the simulacrum vanishes.
+* Mastery Effect: The simulacrum has an additional +1% chance to hit 
+* Decryption Level Effect: +1% Chance for the simulacrum to not vanish
+
+***
+
+* Level Req.: 100
+* Attack Power Modifier: -
+* Chance to Hit: -
+* Chance to Crit: -
+* Speed Modifier: -
+* Mana Cost: 5
+* No. of enemies / allies hit: 1
