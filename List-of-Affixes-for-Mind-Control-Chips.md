@@ -1,0 +1,9 @@
+* Captured Exorions have +1, [+2] to HP Gene Values
+* Captured Exorions have +1, [+2] to MP Gene Values
+* Captured Exorions have +1, [+2] to Physical Attack Rating Gene Values
+* Captured Exorions have +1, [+2] to Physical Defense Rating Gene Values
+* Captured Exorions have +1, [+2] to Energy Attack Rating Gene Values
+* Captured Exorions have +1, [+2] to Energy Defense Rating Gene Values
+* Captured Exorions have +1, [+2] to Speed Rating Gene Values
+* Super Affixes of captured Exorions are pluripotent (they are hidden and can be unlocked at an NPC. Unlocking them allows the player to choose one from a random list. Same as "veiled" in PoE).
+* Ability Talents of captured Exorions are pluripotent (they are hidden and can be unlocked at an NPC. Unlocking them allows the player to choose one from a random list. Same as "veiled" in PoE).
