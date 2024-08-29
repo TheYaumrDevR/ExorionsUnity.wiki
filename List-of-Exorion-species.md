@@ -1,17 +1,17 @@
 ## Mystic Demonic Starter
 
-* Name:
+* Name: Darhor
 * Type: Demonic / Magic
 
 ### Base Stats
 
-* HP:
-* MP:
-* Physical Attack Rating:
-* Energy Attack Rating:
-* Physical Defense Rating:
-* Energy Defense Rating:
-* Speed:
+* HP: 70
+* MP: 60
+* Physical Attack Rating: 110
+* Energy Attack Rating: 90
+* Physical Defense Rating: 60
+* Energy Defense Rating: 60
+* Speed: 100
 
 ### Super Affixes
 
