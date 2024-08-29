@@ -7,3 +7,7 @@
 
 * Damage of Energy Attacks is doubled. 
 * Using Energy Attacks puts a debuff on the Exorion which halves defensive attributes.
+
+## Half of Times Doubled
+
+* Abilities which grant a stack of a charge have a 50% chance to grant an additional charge.
