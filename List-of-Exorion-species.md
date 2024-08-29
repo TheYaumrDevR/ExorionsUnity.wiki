@@ -20,6 +20,8 @@
 * Energy Defense Rating: 60
 * Speed: 100
 
+### Ability Talents
+
 ### Super Affixes
 
 ### Affixes
