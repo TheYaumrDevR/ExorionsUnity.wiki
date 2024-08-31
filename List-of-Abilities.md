@@ -55,6 +55,25 @@
 * Mana Cost: 1
 * No. of enemies / allies hit: 1
 
+## Magic Twister Barrier
+
+* Type: Magic
+* Offensive Type: Physical
+* Makes Contact: No
+* Description: Forms a twister of magic enemy around the user which cuts any enemy entering it. Damages enemies when they use a contact move. The twister lasts for 3 turns.
+* Mastery Effect: +2 to Attack Power Modifier per Level
+* Decryption Level Effect: +1% of damage is dealt as extra energy damage
+
+***
+
+* Level Req.: 6
+* Attack Power Modifier: +60
+* Chance to Hit: -
+* Chance to Crit: +6.7%
+* Speed Modifier: 0
+* Mana Cost: 1
+* No. of enemies / allies hit: 1
+
 ## Simulacrum
 
 * Type: Magic
