@@ -9,3 +9,7 @@
 ## Crippled
 
 * Description: The victim is 10% slower.
+
+## Chilled
+
+* Description: The victim is 10% slower.
