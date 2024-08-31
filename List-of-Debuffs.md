@@ -13,3 +13,7 @@
 ## Chilled
 
 * Description: The victim is 10% slower.
+
+## Frozen
+
+* Description: The victim cannot execute any actions. Nullified by being hit by fire.
