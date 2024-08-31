@@ -93,6 +93,25 @@
 * Mana Cost: 5
 * No. of enemies / allies hit: 1
 
+## Energy Burn
+
+* Type: Magic
+* Offensive Type: Energy
+* Makes Contact: No
+* Description: Burns 3 MP from the enemy. The burned MP deals damage. Can apply the "burned" debuff.
+* Mastery Effect: 
+* Decryption Level Effect:
+
+***
+
+* Level Req.: 
+* Attack Power Modifier: -
+* Chance to Hit: 
+* Chance to Crit: -
+* Speed Modifier: -
+* Mana Cost: 
+* No. of enemies / allies hit: 
+
 ## Simulacrum
 
 * Type: Magic
