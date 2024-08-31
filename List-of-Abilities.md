@@ -62,7 +62,7 @@
 * Makes Contact: No
 * Description: Forms a twister of magic enemy around the user which cuts any enemy entering it. Damages enemies when they use a contact move. The twister lasts for 3 turns.
 * Mastery Effect: +2 to Attack Power Modifier per Level
-* Decryption Level Effect: +1% chance to cripple the enemy on hit.
+* Decryption Level Effect: +1% chance to cripple the enemy on hit. Every 10% the Twister lasts one turn longer.
 
 ***
 
