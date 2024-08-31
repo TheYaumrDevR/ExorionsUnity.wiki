@@ -5,3 +5,7 @@
 ## Shocked
 
 * Description: The victim has 10% less defenses.
+
+## Cripled
+
+* Description: The victim is 10% slower.
