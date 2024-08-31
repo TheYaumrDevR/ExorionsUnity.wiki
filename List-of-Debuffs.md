@@ -12,7 +12,7 @@
 
 ## Chilled
 
-* Description: The victim is 10% slower.
+* Description: The victim is 10% slower. Increases chance of getting frozen by 5%.
 
 ## Frozen
 
