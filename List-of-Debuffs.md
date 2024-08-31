@@ -6,6 +6,6 @@
 
 * Description: The victim has 10% less defenses.
 
-## Cripled
+## Crippled
 
 * Description: The victim is 10% slower.
