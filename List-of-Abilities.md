@@ -74,6 +74,25 @@
 * Mana Cost: 2
 * No. of enemies / allies hit: 1
 
+## Energy Drain
+
+* Type: Magic
+* Offensive Type: Energy
+* Makes Contact: No
+* Description: Steals 3 MP from the victim to transfer it to itself.
+* Mastery Effect: +1% to chance to hit.
+* Decryption Level Effect: +20% chance to steal an additional MP. Chance above 100% is used to calculate whether the next MP will be stolen or not. E.g. with 200% chance 2 additional MP will be stolen.
+
+***
+
+* Level Req.: 4
+* Attack Power Modifier: -
+* Chance to Hit: 65%
+* Chance to Crit: -
+* Speed Modifier: -
+* Mana Cost: 5
+* No. of enemies / allies hit: 1
+
 ## Simulacrum
 
 * Type: Magic
