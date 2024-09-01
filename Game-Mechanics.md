@@ -28,3 +28,8 @@
 ## Potential Level
 
 * Exorions have a Potential Level ranging from 1 to 100.
+* The potential level is based on the area level of the area where the Exorion is found
+* Exorions have the potential level of the area level they are found in
+* When breeding Exorions the potential level of the offspring is the average of potential levels of the parents
+* Exorions with higher potential level are more likely to roll higher Gene Values
+* Exorions with higher potential level are more likely to roll higher tier affixes
