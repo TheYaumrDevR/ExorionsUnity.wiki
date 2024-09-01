@@ -24,3 +24,7 @@
 * Exorion Stats can have a "Gene Expression %" from 0 to 20.
 * The maximum "Gene Expression %" of all stats combined cannot exceed 50%.
 * The "Gene Expression %" increases the power of the stat by the percentage. E.g. a base attack stat of "100" becomes "120" with a "Gene Expression %" of 20%.
+
+## Potential Level
+
+* Exorions have a Potential Level ranging from 1 to 100.
