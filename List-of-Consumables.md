@@ -96,7 +96,7 @@
 
 ***
 
-## Genetic Marker: Energy
+## Genetic Marker: Stamina
 
 * Description: Increases the Gene Expression % of the MP stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
 
