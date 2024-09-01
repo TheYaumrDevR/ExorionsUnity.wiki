@@ -141,3 +141,11 @@
 * Description: Increases the Gene Expression % of the Speed stat by 1%. A Gene Expression % cannot exceed 20% per stat or 50% of all stats total.
 
 * Lore: Genetic research found that most genes are not fully activated, wasting their potential in case of combat relevant genes. Genetic markers were then invented which mark a specific gene in the body to cause the body to activate it more strongly.
+
+***
+
+## Chaotic Mutagen
+
+* Description: Randomizes the Gene Values of an Exorion
+
+* Lore: Scientists sought to improve Exorions with "failed" genes so that they did not have to kill them. The Chaotic Mutagen was thus invented to try and improve the bad genes of "failed" Exorions.
