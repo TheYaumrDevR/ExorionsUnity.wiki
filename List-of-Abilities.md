@@ -99,18 +99,18 @@
 * Offensive Type: Energy
 * Makes Contact: No
 * Description: Burns 3 MP from the enemy. The burned MP deals damage. Can apply the "burned" debuff.
-* Mastery Effect: 
-* Decryption Level Effect:
+* Mastery Effect: +1 to Attack Power per Level
+* Decryption Level Effect: +20% chance to burn an additional MP. Chance above 100% is used to calculate whether the next MP will be burned or not. E.g. with 200% chance 2 additional MP will be burned.
 
 ***
 
-* Level Req.: 
-* Attack Power Modifier: -
-* Chance to Hit: 
-* Chance to Crit: -
+* Level Req.: 20
+* Attack Power Modifier: +12 per burned Mana
+* Chance to Hit: 95%
+* Chance to Crit: +6.7%
 * Speed Modifier: -
-* Mana Cost: 
-* No. of enemies / allies hit: 
+* Mana Cost: 3
+* No. of enemies / allies hit: 1
 
 ## Simulacrum
 
