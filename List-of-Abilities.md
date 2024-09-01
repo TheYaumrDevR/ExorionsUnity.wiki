@@ -112,6 +112,13 @@
 * Mana Cost: 3
 * No. of enemies / allies hit: 1
 
+## Razor Wind
+
+* Type: Wind
+* Offensive Type: Physical
+* Makes Contact: No
+* Description: Forms air into blades and blasts them towards an enemy. Deals wind damage. Can apply the "Crippled" debuff.
+
 ## Simulacrum
 
 * Type: Magic
