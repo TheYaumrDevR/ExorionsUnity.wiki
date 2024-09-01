@@ -2,7 +2,7 @@
 
 # List of God Forge Instructions
 
-## The Merciful Scientist
+## Gift of the Merciful Scientist
 
 * Required Stack: 1
 * Reward: 5 Chaotic Mutagen
