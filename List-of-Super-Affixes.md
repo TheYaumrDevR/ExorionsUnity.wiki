@@ -22,3 +22,8 @@
 
 * Hits from damaging attacks cannot be evaded
 * Cannot deal critical strikes
+
+## Elemental Magic
+
+* All fire, lightning and ice type damage dealt is converted to magic type damage
+* All fire, lightning and ice type damage received is converted to magic type damage
