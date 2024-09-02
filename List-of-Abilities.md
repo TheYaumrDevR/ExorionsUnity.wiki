@@ -119,6 +119,16 @@
 * Makes Contact: No
 * Description: Forms air into blades and blasts them towards an enemy. Deals wind damage. Can apply the "Crippled" debuff.
 
+***
+
+* Level Req.: 1
+* Attack Power Modifier: 55
+* Chance to Hit: 95%
+* Chance to Crit: +6.7%
+* Speed Modifier: -
+* Mana Cost: 2
+* No. of enemies / allies hit: all enemies
+
 ## Simulacrum
 
 * Type: Magic
