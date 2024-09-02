@@ -122,7 +122,7 @@
 ***
 
 * Level Req.: 1
-* Attack Power Modifier: 55
+* Attack Power Modifier: +55
 * Chance to Hit: 95%
 * Chance to Crit: +6.7%
 * Speed Modifier: -
