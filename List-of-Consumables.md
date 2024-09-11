@@ -154,4 +154,4 @@
 
 * Description: Changes the phenotype of an Exorion.
 
-* Lore: The phenotype of an Exorion has no effect on its battle performance. It is thus believed that these items were invented to distinguish one's own Exorion on the battlefield.
+* Lore: The phenotype of an Exorion has no effect on its battle performance. It is thus believed that these items to change an Exorion's appearance were invented to distinguish one's own Exorion on the battlefield.
