@@ -149,3 +149,9 @@
 * Description: Randomizes the Gene Values of an Exorion
 
 * Lore: Scientists sought to improve Exorions with "failed" genes so that they did not have to kill them. The Chaotic Mutagen was thus invented to try and improve the bad genes of "failed" Exorions.
+
+## Phenotype Mutagen
+
+* Description: Changes the phenotype of an Exorion.
+
+* Lore: The phenotype of an Exorion has no effect on its battle performance. It is thus believed that these items were invented to distinguish one's own Exorion on the battlefield.
