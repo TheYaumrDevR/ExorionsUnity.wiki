@@ -11,3 +11,4 @@
 * Captured Exorion are more likely to gain a favourable or neutral outcome when using a Corruptive Data Randomizer on them
 * Captured Exorion have +1, [+2], [+3], [+4], [+5] to Potential Level
 * Captured Exorion have a 5%, [10%], [15%], [20%] chance to level up twice when leveling up
+* Captured Exorion's breeding outcomes are lucky
