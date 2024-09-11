@@ -150,6 +150,8 @@
 
 * Lore: Scientists sought to improve Exorions with "failed" genes so that they did not have to kill them. The Chaotic Mutagen was thus invented to try and improve the bad genes of "failed" Exorions.
 
+***
+
 ## Phenotype Mutagen
 
 * Description: Changes the phenotype of an Exorion.
