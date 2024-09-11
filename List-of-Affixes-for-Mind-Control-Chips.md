@@ -9,3 +9,5 @@
 * Ability Talents of captured Exorions are pluripotent (they are hidden and can be unlocked at an NPC. Unlocking them allows the player to choose one from a random list. Same as "veiled" in PoE).
 * Captured Exorion gain 5%, [10%], [20%], [30%], [50%], [75%], [100%] more experience points
 * Captured Exorion are more likely to gain a favourable or neutral outcome when using a Corruptive Data Randomizer on them
+* Captured Exorion have +1, [+2], [+3], [+4], [+5] to Potential Level
+* Captured Exorion have a 5%, [10%], [15%], [20%] chance to level up twice when leveling up
