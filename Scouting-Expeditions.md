@@ -5,6 +5,8 @@
 * Enemies have 50%, [100%], [200%], [300%] increased critical strike chance.
 * Players cannot deal critical strikes.
 * 20%, [40%], [60%], [100%] chance that super effective attacks from players have normal effectiveness instead.
-* Players cannot use items on Exorions
-* Enemies have 20%, [40%], [60%], [100%] more HP
-* Enemies deal 20%, [30%], [40%], [50%] more damage
+* Players cannot use items on Exorions.
+* Enemies have 20%, [40%], [60%], [100%] more HP.
+* Enemies deal 20%, [30%], [40%], [50%] more damage.
+* Swapping an Exorion in battle deals 5%, [7%], [10%] of their maximum life as damage. 
+* Players cannot swap Exorions in battle (Only can roll on high tier expeditions).
