@@ -277,3 +277,13 @@
 * Description: Revives an Exorion when it is defeated. Restores 100% of its maximum life. Restores 100% of its maximum mana.
 
 * Lore: This powerful all in one medicine was likely created to reduce the amount of medicines a Controller has to carry around to keep its Exorions active.
+
+***
+
+## Tier <No> Entry Permit: <Dungeon Name>
+
+* Description: Allows you to enter a Tier <No> <Dungeon Name> dungeon.
+
+* Some secret facilities and places were locked to prevent unauthorized people from entering. The lock can be released with these entry permits.
+
+* Can have dungeon affixes.
