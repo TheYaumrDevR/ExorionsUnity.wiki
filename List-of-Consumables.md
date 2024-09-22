@@ -157,3 +157,75 @@
 * Description: Changes the phenotype of an Exorion.
 
 * Lore: The phenotype of an Exorion has no effect on its battle performance. It is thus believed that these items to change an Exorion's appearance were invented to distinguish one's own Exorion on the battlefield.
+
+***
+
+## Minor Health Medicine
+
+* Description: Restores 25% of maximum Life.
+
+* Lore: This medicine was invented to increase the longevity of Exorion during battle.
+
+***
+
+## Health Medicine
+
+* Description: Restores 50% of maximum Life.
+
+* Lore: This medicine was invented to increase the longevity of Exorion during battle.
+
+***
+
+## Strong Health Medicine
+
+* Description: Restores 75% of maximum Life.
+
+* Lore: This medicine was invented to increase the longevity of Exorion during battle.
+
+***
+
+## Health Restoration Medicine
+
+* Description: Restores 100% of maximum Life.
+
+* Lore: This medicine was invented to increase the longevity of Exorion during battle.
+
+***
+
+## Minor Stamina Medicine
+
+* Description: Restores 25% of maximum Mana.
+
+* Lore: This medicine was invented to restore the stamina of Exorion so that they could be used longer on the battlefield.
+
+***
+
+## Minor Stamina Medicine
+
+* Description: Restores 25% of maximum Mana.
+
+* Lore: This medicine was invented to restore the stamina of Exorion so that they could be used longer on the battlefield.
+
+***
+
+## Stamina Medicine
+
+* Description: Restores 50% of maximum Mana.
+
+* Lore: This medicine was invented to restore the stamina of Exorion so that they could be used longer on the battlefield.
+
+***
+
+## Strong Stamina Medicine
+
+* Description: Restores 75% of maximum Mana.
+
+* Lore: This medicine was invented to restore the stamina of Exorion so that they could be used longer on the battlefield.
+
+***
+
+## Stamina Restoration Medicine
+
+* Description: Restores 100% of maximum Mana.
+
+* Lore: This medicine was invented to restore the stamina of Exorion so that they could be used longer on the battlefield.
