@@ -32,7 +32,8 @@
 * Dungeons have tiers. The normal / tutorial tier is tier 0. This one does not require an entrance permit.
 * Dungeon tiers go up to tier 20. Each tier increases the level of encountered enemies by 1.
 * The entry permit is only required for dungeons of tier 1 to 20.
-* 
+* Dungeon tiers 1 to 20 have a maximum amount of player deaths. For 1 player it is 6, for 2 players it is 12 and for 3 players it is 18.
+* When the maximum number of deaths is reached the dungeon no longer drops loot.
 
 ## 1 to 3 player Raids
 
