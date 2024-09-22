@@ -280,9 +280,9 @@
 
 ***
 
-## Tier <No> Entry Permit: <Dungeon Name>
+## Tier \<No\> Entry Permit: \<Dungeon Name\>
 
-* Description: Allows you to enter a Tier <No> <Dungeon Name> dungeon.
+* Description: Allows you to enter a Tier \<No\> \<Dungeon Name\> dungeon.
 
 * Some secret facilities and places were locked to prevent unauthorized people from entering. The lock can be released with these entry permits.
 
