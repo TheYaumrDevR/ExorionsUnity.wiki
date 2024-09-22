@@ -42,6 +42,7 @@
 * When a dungeon of a specific tier is completed it is marked as completed for that tier.
 * A dungeon can also drop lower tier or same tier entry permits for any completed dungeons.
 * 1 tier higher entry permits are only dropped for adjacent dungeons.
+* Dungeon entry permits can also have affixes which make the dungeon harder, but increase the reward amount and average rarity of rewards.
 
 ## 1 to 3 player Raids
 
