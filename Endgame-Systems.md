@@ -59,3 +59,5 @@
 * The players have to set up the teams before beginning a boss encounter.
 * The raids can be entered with 1 to 10 players.
 * With multiple players each can contribute a team to each phase of the boss to their liking.
+* Raids reward the player with items and Exorion.
+* Beating the last boss of a raid rewards the players additionally with cosmetics.
