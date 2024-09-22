@@ -286,4 +286,4 @@
 
 * Some secret facilities and places were locked to prevent unauthorized people from entering. The lock can be released with these entry permits.
 
-* Can have dungeon affixes.
+* Can have [dungeon affixes](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/Scouting-Expeditions).
