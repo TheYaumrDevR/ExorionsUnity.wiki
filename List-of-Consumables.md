@@ -221,3 +221,51 @@
 * Description: Restores 100% of maximum Mana.
 
 * Lore: This medicine was invented to restore the stamina of Exorion so that they could be used longer on the battlefield.
+
+***
+
+## Ailment Removal Medicine
+
+* Description: Removes one ailment of choice.
+
+* Lore: Ailments can cripple Exorion on the battlefield and make them unusable in the worst cases. This medicine was invented to get out of such situations.
+
+***
+
+## Minor Consciousness Medicine
+
+* Description: Revives a defeated Exorion and restores it to 25% of maximum life.
+
+* Lore: Health medicines do not work if an Exorion loses consciousness. 
+
+***
+
+## Consciousness Medicine
+
+* Description: Revives a defeated Exorion and restores it to 50% of maximum life.
+
+* Lore: Health medicines do not work if an Exorion loses consciousness. 
+
+***
+
+## Strong Consciousness Medicine
+
+* Description: Revives a defeated Exorion and restores it to 75% of maximum life.
+
+* Lore: Health medicines do not work if an Exorion loses consciousness. 
+
+***
+
+## Consciousness Restoration Medicine
+
+* Description: Revives a defeated Exorion and restores it to 100% of maximum life.
+
+* Lore: Health medicines do not work if an Exorion loses consciousness. 
+
+***
+
+## Complete Restoration Medicine
+
+* Description: Revives an Exorion when it is defeated. Restores 100% of its maximum life. Restores 100% of its maximum mana.
+
+* Lore: This powerful all in one medicine was likely created to reduce the amount of medicines a Controller has to carry around to keep its Exorions active.
