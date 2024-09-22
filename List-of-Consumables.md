@@ -200,14 +200,6 @@
 
 ***
 
-## Minor Stamina Medicine
-
-* Description: Restores 25% of maximum Mana.
-
-* Lore: This medicine was invented to restore the stamina of Exorion so that they could be used longer on the battlefield.
-
-***
-
 ## Stamina Medicine
 
 * Description: Restores 50% of maximum Mana.
