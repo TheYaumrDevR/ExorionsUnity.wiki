@@ -144,6 +144,14 @@
 
 ***
 
+## Genetic Marker Remover
+
+* Description: Decreases the Gene Expression % of a stat of choice by 1%.
+
+* Lore: Sometimes a gene is accidentaly marked for stronger expression. Sometimes different genes need to be expressed to adjust to different combat situations. To do this existing genetic markers need to be removed to be able to express other genes.
+
+***
+
 ## Chaotic Mutagen
 
 * Description: Randomizes the Gene Values of an Exorion
