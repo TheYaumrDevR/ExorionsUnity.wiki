@@ -15,6 +15,18 @@
 
 ## 1 to 3 player Dungeons
 
+* Dungeons are instanced areas with normal enemies and 3 bosses.
+* Players can also encounter wild Exorions normally in dungeons.
+* Each dungeon has a defined set of wild Exorions which can be encountered.
+* Dungeons can also have overworld mechanics like labyrinths or other riddles in them.
+* Dungeons are instanced and not part of the overworld map.
+* Dungeons can be entered and completed with 1, 2 or 3 players.
+* The more players complete the dungeon, the better the rewards are.
+* In 2 player mode players must fight the trash mobs in 2v2 fights with their full teams available.
+* In 3 player mode players must fight the trash mobs in 3v3 fights with their full teams available.
+* Bosses have 2.5 times the HP in 2v2 mode. Their abilities hit both targets and deal 1.5 times more damage.
+* Bosses have four times the HP in 3v3 mode. Their abilities hit both targets and deal 2 times more damage.
+
 ## 1 to 3 player Raids
 
  
