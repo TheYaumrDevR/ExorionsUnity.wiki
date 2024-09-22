@@ -34,6 +34,14 @@
 * The entry permit is only required for dungeons of tier 1 to 20.
 * Dungeon tiers 1 to 20 have a maximum amount of player deaths. For 1 player it is 6, for 2 players it is 12 and for 3 players it is 18.
 * When the maximum number of deaths is reached the dungeon no longer drops loot.
+* Players can heal between encounters with healing consumables.
+* To enter a specific tier of a dungeon a player needs an entry permit for that tier. E.g. for a tier 4 a tier 4 entry permit is required.
+* Tier 0 dungeons drop entry permits to the tier 1 version of that dungeon.
+* Each type of dungeon has a defined set of entry permits of other dungeons it drops. E.g. dungeon A can drop entry permits for itself, dungeon B and dungeon G. These are called adjacent dungeons.
+* A dungeon can drop the tier of entry permits of its current tier, 1 tier higher or any tier lower.
+* When a dungeon of a specific tier is completed it is marked as completed for that tier.
+* A dungeon can also drop lower tier or same tier entry permits for any completed dungeons.
+* 1 tier higher entry permits are only dropped for adjacent dungeons.
 
 ## 1 to 3 player Raids
 
