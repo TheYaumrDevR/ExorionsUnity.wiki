@@ -26,6 +26,13 @@
 * In 3 player mode players must fight the trash mobs in 3v3 fights with their full teams available.
 * Bosses have 2.5 times the HP in 2v2 mode. Their abilities hit both targets and deal 1.5 times more damage.
 * Bosses have four times the HP in 3v3 mode. Their abilities hit both targets and deal 2 times more damage.
+* Dungeons exist as physical locations in the overworld and can be queued / group created or solo entered from there.
+* There is also a dungeon teleporter in the major city which allows players to teleport to discovered / tagged dungeons and back.
+* To enter or queue for a dungeon a player needs an entrance permit which is a consumable item to present to the dungeon gate.
+* Dungeons have tiers. The normal / tutorial tier is tier 0. This one does not require an entrance permit.
+* Dungeon tiers go up to tier 20. Each tier increases the level of encountered enemies by 1.
+* The entry permit is only required for dungeons of tier 1 to 20.
+* 
 
 ## 1 to 3 player Raids
 
