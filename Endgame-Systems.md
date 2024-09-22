@@ -46,7 +46,9 @@
 * Like Rated PvP dungeons have a 1 player, a 2 player and a 3 player ladder.
 * The ladder standing of players is based on points. The points are being given based on each dungeon type and tier completed times affix score. The highest tier times affix score for each dungeon type is then summed together to get the points.
 * If two or more players have the same amount of points then the player with the highest average completion speed across all dungeon types and counted dungeon tiers wins.
+* Like PvP ladders the dungeon ladders have seasonal resets.
+* After each seasonal reset the players gain rewards based on their ladder standings.
 
-## 1 to 3 player Raids
+## 1 to 10 player Raids
 
  
