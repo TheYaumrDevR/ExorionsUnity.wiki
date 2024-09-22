@@ -57,4 +57,5 @@
 * Each tier after easy adds one phase to each boss and legendary adds one bonus boss with two phases.
 * Each phase has to be fought with a different team. The same individual Exorion cannot be part of multiple teams.
 * The players have to set up the teams before beginning a boss encounter.
+* The raids can be entered with 1 to 10 players.
 * With multiple players each can contribute a team to each phase of the boss to their liking.
