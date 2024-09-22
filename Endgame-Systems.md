@@ -51,4 +51,10 @@
 
 ## 1 to 10 player Raids
 
- 
+* Raids are dungeons with 5 boss encounters.
+* Each boss encounter has two phases in the easy tier.
+* Raids have an easy, normal, hard and legendary tier.
+* Each tier after easy adds one phase to each boss and legendary adds one bonus boss with two phases.
+* Each phase has to be fought with a different team. The same individual Exorion cannot be part of multiple teams.
+* The players have to set up the teams before beginning a boss encounter.
+* With multiple players each can contribute a team to each phase of the boss to their liking.
