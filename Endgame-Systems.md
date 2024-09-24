@@ -61,3 +61,9 @@
 * With multiple players each can contribute a team to each phase of the boss to their liking.
 * Raids reward the player with items and Exorion.
 * Beating the last boss of a raid rewards the players additionally with cosmetics.
+
+## Boss Mechanic Ideas
+
+* One shot attack which needs to be stopped with a damage nullifying ability
+* Double one shot: first the boss attacks with a oneshot attack and debuffs the enemy hit. The debuff causes the next attack received to be double effective, have STAB and be a critical strike. The third attack is then another oneshot.
+* Interrupt: Some powerful abilities can be interrupted by hitting the boss with a super effective attack.
