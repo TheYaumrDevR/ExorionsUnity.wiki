@@ -43,8 +43,9 @@
 * A dungeon can also drop lower tier or same tier entry permits for any completed dungeons.
 * 1 tier higher entry permits are only dropped for adjacent dungeons.
 * Dungeon entry permits can also have affixes which make the dungeon harder, but increase the reward amount and average rarity of rewards. The rarity and amount of rewards is also scaled by dungeon tier.
-* Like Rated PvP dungeons have a 1 player, a 2 player and a 3 player ladder.
-* The ladder standing of players is based on points. The points are being given based on each dungeon type and tier completed times affix score. The highest tier times affix score for each dungeon type is then summed together to get the points.
+* Like Rated PvP dungeons have a 1 player, a 2 player and a 3 player ladder, if they are in the ladder pool.
+* Only a limited set of dungeons is in the ladder pool each season.
+* The ladder standing of players is based on points. The points are being given based on each dungeon type and tier completed times affix score. The highest tier times affix score for each dungeon type in the ladder pool is then summed together to get the points.
 * If two or more players have the same amount of points then the player with the highest average completion speed across all dungeon types and counted dungeon tiers wins.
 * Like PvP ladders the dungeon ladders have seasonal resets.
 * After each seasonal reset the players gain rewards based on their ladder standings.
