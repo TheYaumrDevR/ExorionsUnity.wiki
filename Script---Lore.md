@@ -1,3 +1,5 @@
+## Script
+
 The player wakes up in a field camp. Woken up by a Controller NPC who is there with the player. 
 
 The NPC says: "[Class], wake up! I think we have been stalked by ferals. I am going to deal with the problem. Stay here with the repeller."
@@ -26,3 +28,18 @@ Now the player can choose one of three starter Exorion from their class.
 The player progresses to the first town. Before the first town is the area boss.
 
 "When the first Exorion reaches lvl 2, the player character will say: "Looks like I have a talent in this."
+
+***
+
+## Lore
+
+### Interplanetary Archeologist's Guild
+
+* They represent the interests of archeologists and archeology organizations galaxy wide.
+* They were currently tasked to research ancient facilities.
+* To do this the facilities must first be cleared of hazards.
+* They are tasking Controllers to do it for them.
+* The best Controllers are rewarded by them.
+* The best Controllers are determined by the seasonal facility clearance ladder (Dungeon Ladder).
+* Each time a dungeon is cleared they also give item and Exorion rewards based on the player's ladder standing.
+* Each season they pick other facilities (dungeons) to clear. Which are then added into the seasonal ladder pool.
