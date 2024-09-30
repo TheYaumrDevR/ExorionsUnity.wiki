@@ -282,7 +282,7 @@
 
 ## Tier \<No\> Entry Permit: \<Dungeon Name\>
 
-* Description: Allows you to enter a Tier \<No\> \<Dungeon Name\> dungeon. You cann add dungeon affixes to gain access to better rewards on average, but which make the dungeon harder.
+* Description: Allows you to enter a Tier \<No\> \<Dungeon Name\> dungeon. You can add dungeon affixes to gain access to better rewards on average, but which make the dungeon harder.
 
 * Lore: Some secret facilities and places were locked to prevent unauthorized people from entering. The lock can be released with these entry permits. The permit can also be fiddled with to release more and better loot. But this activates additional defensive systems of the facility.
 
