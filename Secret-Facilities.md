@@ -1,3 +1,7 @@
+Secret Facilities are 1 to 3 player dungeons. See the page for Endgame Systems for details.
+
+***
+
 ## Dungeon Modifiers
 
 * 20%, [40%], [60%], [100%] chance that non-effective attacks against players have normal effectiveness instead
