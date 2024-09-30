@@ -9,4 +9,4 @@
 * Enemies have 20%, [40%], [60%], [100%] more HP.
 * Enemies deal 20%, [30%], [40%], [50%] more damage.
 * Swapping an Exorion in battle deals 5%, [7%], [10%] of their maximum life as damage. 
-* Players cannot swap Exorions in battle (Only can roll on high tier expeditions).
+* Players cannot swap Exorions in battle (Only can roll on high tier dungeons).
