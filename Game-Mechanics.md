@@ -33,3 +33,10 @@
 * When breeding Exorions the potential level of the offspring is the average of potential levels of the parents
 * Exorions with higher potential level are more likely to roll higher Gene Values
 * Exorions with higher potential level are more likely to roll higher tier affixes
+
+## Gene Values
+
+* Every Exorion has two Gene Values for each stat ranging from 0 to 47. 
+* The higher numbered Gene Value for a stat is the dominant one and taken into account for calculations.
+* A higher Gene Value for a stat causes that stat to be higher.
+* When breeding an Exorion one of the two Gene Values for each stat is chosen at random to be inherited by the child from each parent.
