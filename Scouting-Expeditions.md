@@ -3,7 +3,7 @@
 * 20%, [40%], [60%], [100%] chance that non-effective attacks against players have normal effectiveness instead
 * 1, [2], [3], [4] Last slots in the party are disabled. The disabled slots are locked in as soon as the player enters the dungeon. The player then cannot reenter the dungeon with a different party.
 * Enemies have 50%, [100%], [200%], [300%] increased critical strike chance.
-* Player Exorions cannot deal critical strikes.
+* Player Exorion critical strikes are unlucky, [Player Exorions cannot deal critical strikes].
 * 20%, [40%], [60%], [100%] chance that super effective attacks from players have normal effectiveness instead.
 * Players cannot use items on Exorions.
 * Enemies have 20%, [40%], [60%], [100%] more HP.
@@ -16,3 +16,4 @@
 * Enemy critical strikes are lucky (game rolls twice, if critical strike occurs)
 * Enemy accuracy is lucky (game rolls twice, if enemy hits)
 * All enemy damaging hits have a 10%, [25%], [50%], [100%] chance to generate a velocity charge.
+* Player Exorion Evasiveness is unlucky, [Enemy hits cannot be evaded]
