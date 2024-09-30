@@ -287,3 +287,9 @@
 * Lore: Some secret facilities and places were locked to prevent unauthorized people from entering. The lock can be released with these entry permits. The permit can also be fiddled with to release more and better loot. But this activates additional defensive systems of the facility.
 
 * Can have [dungeon affixes](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/Scouting-Expeditions).
+
+## Entry Permit Hack
+
+* Description: Adds an [affix](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/Scouting-Expeditions) of choice to an Entry Permit.
+
+* Lore: Some facilities hide areas where high value stashes are stored. These are guarded by higher security. The security increases with the value of the stashes. These hacks can be applied on Entry Permits to enable them to unlock high value areas of choice in the facilities, if the Controller feels powerful enough.
