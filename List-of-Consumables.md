@@ -288,6 +288,8 @@
 
 * Can have [dungeon affixes](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/Scouting-Expeditions).
 
+***
+
 ## Entry Permit Hack
 
 * Description: Adds an [affix](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/Scouting-Expeditions) of choice to an Entry Permit.
