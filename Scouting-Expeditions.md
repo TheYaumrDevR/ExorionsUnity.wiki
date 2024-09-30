@@ -13,4 +13,6 @@
 * All enemy damaging hits have a 5%, [10%], [25%], [50%] chance to ignite.
 * All enemy damaging hits have a 5%, [10%], [25%], [50%] chance to freeze.
 * All enemy damaging hits have a 5%, [10%], [25%], [50%] chance to paralyze.
+* Enemy critical strikes are lucky (game rolls twice, if critical strike occurs)
+* Enemy accuracy is lucky (game rolls twice, if enemy hits)
 * All enemy damaging hits have a 10%, [25%], [50%], [100%] chance to generate a velocity charge.
