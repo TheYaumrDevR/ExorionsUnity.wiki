@@ -21,3 +21,13 @@ Secret Facilities are 1 to 3 player dungeons. See the page for Endgame Systems f
 * Enemy accuracy is lucky (game rolls twice, if enemy hits)
 * All enemy damaging hits have a 10%, [25%], [50%], [100%] chance to generate a velocity charge.
 * Player Exorion Evasiveness is unlucky, [Enemy hits cannot be evaded]
+
+***
+
+## Master Facility Hacker
+
+* The Master Facility Hacker is an NPC
+* He is located in major cities and sells Master Facility Hacks. They add an additional system to a dungeon.
+* They are inserted into the dungeon at the dungeon entrance.
+* The Master Facility Hacker sells the Master Facility Hacks for a developer determined price of consumables.
+* The available Hacks rotate every season.
