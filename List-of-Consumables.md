@@ -295,3 +295,27 @@
 * Description: Adds an [affix](https://github.com/TheYaumrDevR/ExorionsUnity/wiki/Scouting-Expeditions) of choice to an Entry Permit.
 
 * Lore: Some facilities hide areas where high value stashes are stored. These are guarded by higher security. The security increases with the value of the stashes. These hacks can be applied on Entry Permits to enable them to unlock high value areas of choice in the facilities, if the Controller feels powerful enough.
+
+***
+
+## Weak additional Ovulation Hormones
+
+* Can be applied on a female Exorion. When applied the Exorion will produce two eggs when breeding it the next time.
+
+* Lore: The leading theory is that Exorion's natural reproductiveness was restricted to produce one egg per breeding cycle so that they do not become too invasive when they escape into the wild. These hormones were created for breeders so that their Exorion would produce more than one egg per breeding cycle. It seems like the underlying mechanism is somewhat opposite of a birth control pill.
+
+***
+
+## Additional Ovulation Hormones
+
+* Can be applied on a female Exorion. When applied the Exorion will produce three eggs when breeding it the next time.
+
+* Lore: The leading theory is that Exorion's natural reproductiveness was restricted to produce one egg per breeding cycle so that they do not become too invasive when they escape into the wild. These hormones were created for breeders so that their Exorion would produce more than one egg per breeding cycle. It seems like the underlying mechanism is somewhat opposite of a birth control pill.
+
+***
+
+## Strong additional Ovulation Hormones
+
+* Can be applied on a female Exorion. When applied the Exorion will produce four eggs when breeding it the next time.
+
+* Lore: The leading theory is that Exorion's natural reproductiveness was restricted to produce one egg per breeding cycle so that they do not become too invasive when they escape into the wild. These hormones were created for breeders so that their Exorion would produce more than one egg per breeding cycle. It seems like the underlying mechanism is somewhat opposite of a birth control pill.
