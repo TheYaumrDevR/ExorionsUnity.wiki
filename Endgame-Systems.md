@@ -12,6 +12,11 @@
 * The ladders reset every season.
 * Based on the player's standing in the ladder they gain cosmetic rewards, such as character customization options, Exorion phenotypes, ability skins, titles, etc.
 * After a PvP match concludes, the player gets rewarded items and Exorions based on how many enemy Exorions they knocked out and their rank in the ladder. Higher ranked players gain more and rarer items and Exorions after the matche's conclusion.
+* Before the match starts players have to ban and pick Exorions from their pool.
+* First each player bans an Exorion which cannot be used in the match.
+* Then the first player picks two Exorions from their posession which the other player sees.
+* The other player then picks two of his, etc. This continues until both players have their team full.
+* PVP Arena also have some kind of effect, e.g. DOTs are stronger, weather abilities are stronger, field abilities are stronger, etc. This effect rotates every week.
 
 ## 1 to 3 player Dungeons
 
